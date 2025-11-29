@@ -1,0 +1,5 @@
+{
+  "name": "SolveMyProblem- Student-Company Problem Solver",
+  "description": "A platform connecting companies with students to solve real-world problems. Features role-based access, .edu email verification, and AI-assisted problem drafting.",
+  "requestFramePermissions": []
+}
